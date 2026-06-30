@@ -1,0 +1,34 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-warmblack: #12100E;
+  --color-cream: #F5EFE6;
+  --color-amberaccent: #E8821A;
+  --color-warmwhite: #FAF6F0;
+  --color-darkslate: #1F1B16;
+
+  --color-amber-400: #F39833;
+  --color-amber-500: #E8821A;
+  --color-amber-600: #C5680E;
+  --color-amber-700: #9E4E05;
+}
+
+/* Custom fade transitions and pulsing animations for panic-rescue visual states */
+@keyframes pulse-ring {
+  0% { transform: scale(0.95); opacity: 0.5; }
+  50% { transform: scale(1.05); opacity: 0.8; }
+  100% { transform: scale(0.95); opacity: 0.5; }
+}
+
+.animate-pulse-ring {
+  animation: pulse-ring 2s infinite ease-in-out;
+}
+
+
+
+

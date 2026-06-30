@@ -1,0 +1,6 @@
+{
+  "name": "Clutch — your last-minute rescue agent.",
+  "description": "Clutch triages messy, panicked text or voice dumps, scores tasks by consequence, plans against real user habits, and offers 1-click rescue actions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
